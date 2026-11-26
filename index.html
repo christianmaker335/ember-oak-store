@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember &amp; Oak | Handcrafted Candles &amp; Home Fragrance</title>
+  <meta name="description" content="Small-batch soy candles and home fragrance, hand-poured with natural ingredients.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">Free shipping on orders over $60 · Hand-poured in small batches</div>
+
+  <header class="site-header">
+    <a href="#top" class="logo">Ember <span>&amp;</span> Oak</a>
+    <nav class="nav" id="nav">
+      <a href="#shop">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" id="open-cart" aria-label="Open cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">The Winter Collection</p>
+        <h1>Light a little warmth into every room.</h1>
+        <p class="hero-text">Small-batch soy candles, hand-poured with natural wax, cotton wicks and fragrance oils that never overpower.</p>
+        <div class="hero-buttons">
+          <a href="#shop" class="btn btn-primary">Shop the collection</a>
+          <a href="#story" class="btn btn-ghost">Our story</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature"><h3>100% Soy Wax</h3><p>Clean-burning and renewable.</p></div>
+      <div class="feature"><h3>Hand-Poured</h3><p>Made in batches of 20 or fewer.</p></div>
+      <div class="feature"><h3>50+ Hour Burn</h3><p>Slow, even and long-lasting.</p></div>
+      <div class="feature"><h3>Easy Returns</h3><p>30 days, no questions asked.</p></div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-head">
+        <p class="eyebrow">Shop</p>
+        <h2>Our Bestsellers</h2>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="candles">Candles</button>
+        <button class="filter" data-filter="diffusers">Diffusers</button>
+        <button class="filter" data-filter="gifts">Gift Sets</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-visual"></div>
+      <div class="story-text">
+        <p class="eyebrow">Our Story</p>
+        <h2>Made slowly, on purpose.</h2>
+        <p>Ember &amp; Oak began in a small kitchen with one pot of wax and a stubborn idea: a candle should make a home feel calmer, not louder.</p>
+        <p>Today we still pour every candle by hand, using recyclable vessels and fragrances blended with care. Nothing rushed, nothing wasted.</p>
+        <a href="#shop" class="btn btn-primary">Discover the range</a>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="section-head">
+        <p class="eyebrow">Reviews</p>
+        <h2>Loved by our customers</h2>
+      </div>
+      <div class="review-grid">
+        <blockquote><p>The Amber Hearth fills my whole flat without being heavy. Easily the best candle I’ve owned.</p><cite>Amara O. ★★★★★</cite></blockquote>
+        <blockquote><p>Beautiful packaging and a gorgeous scent. I ordered three gift sets for the holidays.</p><cite>Daniel K. ★★★★★</cite></blockquote>
+        <blockquote><p>It burns evenly right to the end, and the jar is perfect for reuse afterwards.</p><cite>Sofia R. ★★★★★</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="newsletter" id="contact">
+      <h2>Join the Ember &amp; Oak circle</h2>
+      <p>Get 10% off your first order and early access to new scents.</p>
+      <form class="news-form" id="news-form">
+        <input type="email" id="news-email" placeholder="Your email address" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="form-note" id="news-note"></p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><a href="#top" class="logo">Ember <span>&amp;</span> Oak</a><p>Handcrafted candles and home fragrance.</p></div>
+      <div><h4>Shop</h4><a href="#shop">Candles</a><a href="#shop">Diffusers</a><a href="#shop">Gift Sets</a></div>
+      <div><h4>Help</h4><a href="#contact">Shipping</a><a href="#contact">Returns</a><a href="#contact">Contact</a></div>
+    </div>
+    <p class="copyright">© 2026 Ember &amp; Oak. A portfolio project.</p>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart" id="cart" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="close-cart" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-primary btn-full" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <button class="close-btn" id="close-modal" aria-label="Close checkout">✕</button>
+      <div id="checkout-view">
+        <h3>Checkout</h3>
+        <div class="summary" id="summary"></div>
+        <form id="checkout-form">
+          <input type="text" placeholder="Full name" required>
+          <input type="email" placeholder="Email address" required>
+          <input type="text" placeholder="Delivery address" required>
+          <button type="submit" class="btn btn-primary btn-full">Place order</button>
+        </form>
+        <p class="form-note">Demo checkout: no real payment is taken.</p>
+      </div>
+      <div id="success-view" class="success" hidden>
+        <div class="tick">✓</div>
+        <h3>Thank you for your order!</h3>
+        <p>A confirmation would be on its way to your inbox.</p>
+        <button class="btn btn-primary" id="done-btn">Continue shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+                                                                                                                                                    </html>
